@@ -39,15 +39,21 @@ Adult material, where any Omnius space offers it at all, is separate from Gather
 
 ## Licensing
 
-- **Backend: MIT.** Decided. The Gather backend is MIT licensed, like the rest of the Omnius core — take it, build on it, fork it.
-- **Frontend, hosted sites, nodes, and servers: under review.** How the parts people run as a public service should be licensed — so a big host can't take the community's work, close it, and extract from it, while small operators and forks stay genuinely free — is an open question being decided in the open. A licensing policy proposal is being prepared for that decision; until Chris decides, no license beyond the backend's MIT is adopted or implied for those parts, and this README will be updated with the outcome.
+Decided 2026-12-23. This licensing policy is for **Gather**; other Omnius projects keep their own licensing.
+
+- **Backend and official frontend / hosted-site / node / server code: AGPL-3.0-only.** If you run a modified Gather as a public service, the people using it can get the source of the version you run. Forks are welcome — they just can't go closed while serving the public.
+- **Plugin/theme/API exception:** build on top of Gather through its plugin, theme, and API interfaces and your version is yours — closed, commercial, whatever licensing you choose. Things built through the front door belong to their builders.
+- **Bad actors:** derivative platforms that act in bad faith may have their platform access (federation/trust/flagship access) revoked. That's an access policy, not a license condition — anyone may run a node; nobody is entitled to the flagship's trust.
+- **Spec/protocol and SDKs: MIT.** Simple on purpose, so anyone can implement or build against Gather.
+- **Contributors keep their own work.** DCO sign-off, no CLA. If CereTech likes something you made, we'll either make our own version or reach out for your full permission to use yours.
+- Anything already released under MIT stays MIT — grants already made are irrevocable. Exact AGPL-3.0 text and exception wording will ship with the code when code lands; a plain-English summary lives in [Omnius Legal](https://github.com/Cere-Tech/Omnius-Legal/blob/main/LICENSING.md).
 
 ## Status
 
-Design and vision stage. Flagship instance first, PWA first, dating deferred. Ad model and v1 scope are still being decided in the open, as is frontend/site/node/server licensing (see Licensing above); the backend license is settled: MIT.
+Design and vision stage. Flagship instance first, PWA first, dating deferred. Ad model and v1 scope are still being decided in the open; licensing is settled (see Licensing above).
 
 ## The Omnius family
 
 Gather is one part of [Omnius](https://github.com/Cere-Tech) — open tools you own, built by CereTech: Persona (characters), Gather (social), Freeport (game store), Beatstorm (music creation), Tephra (AI-DJ radio), SongSense (music packets for AI), Maxivisor (identity/SSO, credits, messaging, and admin around a hardened core), Collab (the builder's go-between), Vessara (character bodies), and Legal (unified plain-English Terms/Privacy).
 
-Backend MIT licensed; frontend/site/node/server licensing under review (see Licensing above). By CereTech.
+Gather backend and official frontend/node/server code AGPL-3.0-only with a plugin/theme/API exception; spec/SDKs MIT (see Licensing above). By CereTech.
