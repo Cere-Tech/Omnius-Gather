@@ -24,12 +24,30 @@ Gather follows the Omnius cornerstones: modularity, interconnectivity, and flexi
 
 Gather is planned to speak the shared **Omnius Packet Protocol** — a common envelope with capability negotiation ("announce capabilities, not identity"), a shared timeline, Maxivisor scoped tokens, Collab grants, and signed packets (design stage). Modules degrade gracefully standalone, so nothing is forced to depend on the whole family to be useful.
 
+## Age and safety
+
+Gather is **13+ minimum**. Social media can do real harm to younger kids, and Gather is not built for them — so under-13s are not welcome here, full stop.
+
+That line has to be enforced without turning Gather into an identity checkpoint. Enforcement is privacy-preserving by design:
+
+- **Self-attestation** at signup, plus **privacy-preserving age signals** where available (for example, an age-band signal from the device or platform that says "13 or over" without handing Gather a name, birthdate, or document).
+- **Parental consent** where the law requires it for a minor's account or data.
+- **No ID upload. No biometric age estimation** — no face scans, no document scans, no building a database of children's identities in the name of protecting them.
+- **Jurisdictional variation is expected:** minimum ages and consent rules differ by country and state, and Gather instances must follow the law where their users are. Where a jurisdiction requires more than this baseline, the stricter rule applies there; where a law would require identity collection Gather refuses to do, that feature or region waits rather than the privacy line moving.
+
+Adult material, where any Omnius space offers it at all, is separate from Gather's general social space and held to stricter lines: **18+ for non-generated adult material, 21+ for generated adult material**, behind their own clearly separated, age-restricted gates. Nothing adult belongs in spaces a 13-year-old can reach.
+
+## Licensing
+
+- **Backend: MIT.** Decided. The Gather backend is MIT licensed, like the rest of the Omnius core — take it, build on it, fork it.
+- **Frontend, hosted sites, nodes, and servers: under review.** How the parts people run as a public service should be licensed — so a big host can't take the community's work, close it, and extract from it, while small operators and forks stay genuinely free — is an open question being decided in the open. A licensing policy proposal is being prepared for that decision; until Chris decides, no license beyond the backend's MIT is adopted or implied for those parts, and this README will be updated with the outcome.
+
 ## Status
 
-Design and vision stage. Flagship instance first, PWA first, dating deferred. Ad model, formal license adoption, and v1 scope are still being decided in the open.
+Design and vision stage. Flagship instance first, PWA first, dating deferred. Ad model and v1 scope are still being decided in the open, as is frontend/site/node/server licensing (see Licensing above); the backend license is settled: MIT.
 
 ## The Omnius family
 
 Gather is one part of [Omnius](https://github.com/Cere-Tech) — open tools you own, built by CereTech: Persona (characters), Gather (social), Freeport (game store), Beatstorm (music creation), Tephra (AI-DJ radio), SongSense (music packets for AI), Maxivisor (identity/SSO, credits, messaging, and admin around a hardened core), Collab (the builder's go-between), Vessara (character bodies), and Legal (unified plain-English Terms/Privacy).
 
-MIT licensed. By CereTech.
+Backend MIT licensed; frontend/site/node/server licensing under review (see Licensing above). By CereTech.
