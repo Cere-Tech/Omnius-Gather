@@ -35,7 +35,7 @@ That line has to be enforced without turning Gather into an identity checkpoint.
 - **No ID upload. No biometric age estimation** — no face scans, no document scans, no building a database of children's identities in the name of protecting them.
 - **Jurisdictional variation is expected:** minimum ages and consent rules differ by country and state, and Gather instances must follow the law where their users are. Where a jurisdiction requires more than this baseline, the stricter rule applies there; where a law would require identity collection Gather refuses to do, that feature or region waits rather than the privacy line moving.
 
-Adult material, where any Omnius space offers it at all, is separate from Gather's general social space and held to stricter lines: **18+ for non-generated adult material, 21+ for generated adult material**, behind their own clearly separated, age-restricted gates. Nothing adult belongs in spaces a 13-year-old can reach.
+Adult material, where any Omnius space offers it at all, is separate from Gather's general social space and held to stricter lines: **18+ for non-generated adult material, 21+ for generated adult material**, behind their own clearly separated, age-restricted gates. Nothing adult belongs in spaces a 13-year-old can reach. Verified SFW generated content may be any age (Gather itself remains 13+); if publicly displayed generated content is reported as not actually SFW, it is always removed from public display pending review, and reinstated only if verified SFW.
 
 ## Licensing
 
